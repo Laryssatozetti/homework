@@ -1,0 +1,404 @@
+commit 124d237b72f082cc63a83b12ae4a16a895f12802
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:53:13 2025 +0200
+
+    remove duplicate chorus files and update song.txt references
+
+diff --git a/song.txt b/song.txt
+index b27e4b0..e872c3b 100644
+--- a/song.txt
++++ b/song.txt
+@@ -12,4 +12,4 @@ Verse-4.txt
+ 
+ Pre-Chorus-1.txt
+ 
+-Chorus-1.txt
+\ No newline at end of file
++Chorus.txt
+\ No newline at end of file
+
+commit eeb58092fdcc32a38e34b6f0b2a5b0d3ab095366
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:44:00 2025 +0200
+
+    replaced the cutted text with the name of the file in the song file
+
+diff --git a/song.txt b/song.txt
+index c40567a..b27e4b0 100644
+--- a/song.txt
++++ b/song.txt
+@@ -1,55 +1,15 @@
+-[Verse 1]
+-I like digging holes and hiding things inside them
+-When I grow old, I hope I won't forget to find them
+-'Cause I've got memories and travel like gypsies in the night
++Verse-1.txt
+ 
+-[Verse 2]
+-I build a home and wait for someone to tear it down
+-Then pack it up in boxes, head for the next town running
+-'Cause I've got memories and travel like gypsies in the night
++Verse-2.txt
+ 
+-[Pre-Chorus]
+-And a thousand times I've seen this road
+-A thousand times
++Pre-Chorus.txt
+ 
+-[Chorus]
+-I've got no roots
+-But my home was never on the ground
+-I've got no roots
+-But my home was never on the ground
+-I've got no roots
+-I've got no roots
+-I've got no roots
+-But my home was never on the ground
+-I've got no roots
+-But my home was never on the ground
+-I've got no roots
+-I've got no roots
++Chorus.txt
+ 
+-[Verse 3]
+-I like standing still but that's just a wishful plan
+-Ask me where I come from, I'll say a different land
+-But I've got memories and travel like gypsies in the night
++Verse-3.txt
+ 
+-[Verse 4]
+-I count gates and numbers, then play the guessing game
+-It's just the place that changes, the rest is still the same
+-But I've got memories and travel like gypsies in the night
++Verse-4.txt
+ 
+-[Pre-Chorus]
+-And a thousand times I've seen this road
+-A thousand times
++Pre-Chorus-1.txt
+ 
+-[Chorus]
+-I've got no roots
+-But my home was never on the ground
+-I've got no roots
+-But my home was never on the ground
+-I've got no roots
+-I've got no roots
+-I've got no roots
+-But my home was never on the ground
+-I've got no roots
+-But my home was never on the ground
+-I've got no roots
+-I've got no roots
+\ No newline at end of file
++Chorus-1.txt
+\ No newline at end of file
+
+commit 7a8c984d872d357554bceaa196ee85bee54cb21e
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:24:24 2025 +0200
+
+    add lyrict to the file
+
+diff --git a/song.txt b/song.txt
+new file mode 100644
+index 0000000..c40567a
+--- /dev/null
++++ b/song.txt
+@@ -0,0 +1,55 @@
++[Verse 1]
++I like digging holes and hiding things inside them
++When I grow old, I hope I won't forget to find them
++'Cause I've got memories and travel like gypsies in the night
++
++[Verse 2]
++I build a home and wait for someone to tear it down
++Then pack it up in boxes, head for the next town running
++'Cause I've got memories and travel like gypsies in the night
++
++[Pre-Chorus]
++And a thousand times I've seen this road
++A thousand times
++
++[Chorus]
++I've got no roots
++But my home was never on the ground
++I've got no roots
++But my home was never on the ground
++I've got no roots
++I've got no roots
++I've got no roots
++But my home was never on the ground
++I've got no roots
++But my home was never on the ground
++I've got no roots
++I've got no roots
++
++[Verse 3]
++I like standing still but that's just a wishful plan
++Ask me where I come from, I'll say a different land
++But I've got memories and travel like gypsies in the night
++
++[Verse 4]
++I count gates and numbers, then play the guessing game
++It's just the place that changes, the rest is still the same
++But I've got memories and travel like gypsies in the night
++
++[Pre-Chorus]
++And a thousand times I've seen this road
++A thousand times
++
++[Chorus]
++I've got no roots
++But my home was never on the ground
++I've got no roots
++But my home was never on the ground
++I've got no roots
++I've got no roots
++I've got no roots
++But my home was never on the ground
++I've got no roots
++But my home was never on the ground
++I've got no roots
++I've got no roots
+\ No newline at end of file
+commit 60de10b2fea02a6f51e12b75c160dd55105171b9
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:28:12 2025 +0200
+
+    add the verse1 in the file
+
+diff --git a/verse-1.txt b/verse-1.txt
+new file mode 100644
+index 0000000..75568af
+--- /dev/null
++++ b/verse-1.txt
+@@ -0,0 +1,3 @@
++I like digging holes and hiding things inside them
++When I grow old, I hope I won't forget to find them
++'Cause I've got memories and travel like gypsies in the night
+\ No newline at end of file
+commit edb21db828d7aaa49b82456de2678b26d85c8301
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:31:38 2025 +0200
+
+    add the verse2 in the file
+
+diff --git a/verse-2.txt b/verse-2.txt
+new file mode 100644
+index 0000000..e782f79
+--- /dev/null
++++ b/verse-2.txt
+@@ -0,0 +1,3 @@
++I build a home and wait for someone to tear it down
++Then pack it up in boxes, head for the next town running
++'Cause I've got memories and travel like gypsies in the night
+\ No newline at end of file
+commit 4aec445c2d6809fc9a4116203bda6fd69be7b414
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:34:05 2025 +0200
+
+    add the pre-chorus in the file
+
+diff --git a/pre-chorus.txt b/pre-chorus.txt
+new file mode 100644
+index 0000000..c5b5732
+--- /dev/null
++++ b/pre-chorus.txt
+@@ -0,0 +1,2 @@
++And a thousand times I've seen this road
++A thousand times
+\ No newline at end of file
+commit dbc32db2e9ba534e92ce7257b2b9ca1db6ddeb4f
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:47:57 2025 +0200
+
+    Revert "removed the first line"
+    
+    This reverts commit 79bd50fd9d81d63f066abe8f98082ba98fabbec7.
+
+diff --git a/chorus.txt b/chorus.txt
+index 14a1a72..52fd2de 100644
+--- a/chorus.txt
++++ b/chorus.txt
+@@ -1,4 +1,4 @@
+-
++I've got no roots
+ But my home was never on the ground
+ I've got no roots
+ But my home was never on the ground
+
+commit 79bd50fd9d81d63f066abe8f98082ba98fabbec7
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:45:00 2025 +0200
+
+    removed the first line
+
+diff --git a/chorus.txt b/chorus.txt
+index 52fd2de..14a1a72 100644
+--- a/chorus.txt
++++ b/chorus.txt
+@@ -1,4 +1,4 @@
+-I've got no roots
++
+ But my home was never on the ground
+ I've got no roots
+ But my home was never on the ground
+
+commit fc49b6ed66bbe5dca0f51f75501de0fdac5955ea
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:35:22 2025 +0200
+
+    add the chorus in the file
+
+diff --git a/chorus.txt b/chorus.txt
+new file mode 100644
+index 0000000..52fd2de
+--- /dev/null
++++ b/chorus.txt
+@@ -0,0 +1,12 @@
++I've got no roots
++But my home was never on the ground
++I've got no roots
++But my home was never on the ground
++I've got no roots
++I've got no roots
++I've got no roots
++But my home was never on the ground
++I've got no roots
++But my home was never on the ground
++I've got no roots
++I've got no roots
+\ No newline at end of file
+commit 6197861e5ccd77785d09d9c1e3c9f24679c09ddc
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:37:12 2025 +0200
+
+    add the verse3 in the file
+
+diff --git a/verse-3.txt b/verse-3.txt
+new file mode 100644
+index 0000000..b5c17c6
+--- /dev/null
++++ b/verse-3.txt
+@@ -0,0 +1,3 @@
++I like standing still but that's just a wishful plan
++Ask me where I come from, I'll say a different land
++But I've got memories and travel like gypsies in the night
+\ No newline at end of file
+commit 466bf2ea74ce6ddddf366f343aa455febb1abfb5
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:38:47 2025 +0200
+
+    add the verse4 in the file
+
+diff --git a/verse-4.txt b/verse-4.txt
+new file mode 100644
+index 0000000..91976a8
+--- /dev/null
++++ b/verse-4.txt
+@@ -0,0 +1,3 @@
++I count gates and numbers, then play the guessing game
++It's just the place that changes, the rest is still the same
++But I've got memories and travel like gypsies in the night
+\ No newline at end of file
+commit 75d3ab1f0e8a258c84138c204bfd0b36906b833c
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:40:58 2025 +0200
+
+    add the second pre chorus in the file
+
+diff --git a/pre-chorus-1.txt b/pre-chorus-1.txt
+new file mode 100644
+index 0000000..c5b5732
+--- /dev/null
++++ b/pre-chorus-1.txt
+@@ -0,0 +1,2 @@
++And a thousand times I've seen this road
++A thousand times
+\ No newline at end of file
+commit 198d135e8c68a1566cfe7bc2ba6abea4d86bd5c9
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:57:08 2025 +0200
+
+    remove duplicate chorus files and update song.txt references
+
+commit 124d237b72f082cc63a83b12ae4a16a895f12802
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:53:13 2025 +0200
+
+    remove duplicate chorus files and update song.txt references
+
+commit dbc32db2e9ba534e92ce7257b2b9ca1db6ddeb4f
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:47:57 2025 +0200
+
+    Revert "removed the first line"
+    
+    This reverts commit 79bd50fd9d81d63f066abe8f98082ba98fabbec7.
+
+commit 79bd50fd9d81d63f066abe8f98082ba98fabbec7
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:45:00 2025 +0200
+
+    removed the first line
+
+commit eeb58092fdcc32a38e34b6f0b2a5b0d3ab095366
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:44:00 2025 +0200
+
+    replaced the cutted text with the name of the file in the song file
+
+commit 458d960efe7957bfc9a2d6642cff107b55535e73
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:42:04 2025 +0200
+
+    add the second chorus in the file
+
+commit 75d3ab1f0e8a258c84138c204bfd0b36906b833c
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:40:58 2025 +0200
+
+    add the second pre chorus in the file
+
+commit 466bf2ea74ce6ddddf366f343aa455febb1abfb5
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:38:47 2025 +0200
+
+    add the verse4 in the file
+
+commit 6197861e5ccd77785d09d9c1e3c9f24679c09ddc
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:37:12 2025 +0200
+
+    add the verse3 in the file
+
+commit fc49b6ed66bbe5dca0f51f75501de0fdac5955ea
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:35:22 2025 +0200
+
+    add the chorus in the file
+
+commit 4aec445c2d6809fc9a4116203bda6fd69be7b414
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:34:05 2025 +0200
+
+    add the pre-chorus in the file
+
+commit edb21db828d7aaa49b82456de2678b26d85c8301
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:31:38 2025 +0200
+
+    add the verse2 in the file
+
+commit 60de10b2fea02a6f51e12b75c160dd55105171b9
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:28:12 2025 +0200
+
+    add the verse1 in the file
+
+commit 7a8c984d872d357554bceaa196ee85bee54cb21e
+Author: Brandao Tosetti de Souza <larybts@amazon.com>
+Date:   Mon Oct 20 15:24:24 2025 +0200
+
+    add lyrict to the file
