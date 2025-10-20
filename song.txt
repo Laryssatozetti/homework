@@ -12,4 +12,4 @@ Verse-4.txt
 
 Pre-Chorus-1.txt
 
-Chorus-1.txt
+Chorus.txt
